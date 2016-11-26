@@ -13,5 +13,10 @@
 
 
 ## How To Make A Keylogger
-1. Windows : 윈도우 후킹에 사용되는 Win API SetWindowsHookEx()를 사용
-2. 👍 Linux : 
+1. Windows : 윈도우 후킹에 사용되는 Win API SetWindowsHookEx(), GetAsyncKeyState()를 사용하는 방법 등등..
+2. 👍 Linux : UserLevel Keylogger, **KernelLevel Keylogger**
+
+
+## KernelLevel Keylogger
+커널 내부로 삽입하는 방식을 통해 키로거를 구현하여 UserLevel Keylogger에 비해 탐지가 어려운 특징
+1. System Call 이용 : 
