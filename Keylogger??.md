@@ -37,6 +37,8 @@ ex) WIN API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState
 ## KernelLevel Keylogger
 
 1. 커널 내부로 삽입하는 방식을 통해 키로거를 구현  =>  UserLevel Keylogger에 비해 탐지가 어려운 특징
-2. 특정 System call, Driver 후킹하는 방식을 통해 구현  => 커널 무결성과 코드 검사 툴에 의해 감지될 수 있는 단점
-
+2. 특정 System call(sys_read, sys_write), Driver 후킹하는 방식을 통해 구현 
+=> 커널 무결성과 코드 검사 툴에 의해 감지될 수 있는 단점
+3. sys_read, sys_write 시스템 콜 사용으로 전체 시스템이 불안정해지고 느려지는 단점
+4. tty 버퍼 프로세싱 함수를 가로채는 방법도 존재.
 
