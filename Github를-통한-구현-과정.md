@@ -60,6 +60,8 @@
 
 ![http://cfile21.uf.tistory.com/image/2569CF4D58399E973678E8](http://cfile21.uf.tistory.com/image/2569CF4D58399E973678E8)
 
+[https://github.com/Oss9935/-OSS-keylogger/commit/37f89ce0505042b2db3230f3270b6f0cc6a3b9ee](https://github.com/Oss9935/-OSS-keylogger/commit/37f89ce0505042b2db3230f3270b6f0cc6a3b9ee)
+
 - 서버 프로그램 branch 생성
 
 
@@ -68,6 +70,8 @@
 ###7. Target : exe.c (send_log_client) // BBKim
 
 ![http://cfile10.uf.tistory.com/image/210DC84F5839A00733105E](http://cfile10.uf.tistory.com/image/210DC84F5839A00733105E)
+
+[https://github.com/Oss9935/-OSS-keylogger/commit/07cc527e3a0dc2c2039bda2e7014aba5878ec0c9](https://github.com/Oss9935/-OSS-keylogger/commit/07cc527e3a0dc2c2039bda2e7014aba5878ec0c9)
 
 - 클라이언트 개발을 위한 branch : send_log_client 생성
 
