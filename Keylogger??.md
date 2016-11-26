@@ -4,9 +4,17 @@
 
 ## Keylogger?
 
-키보드를 통한 입력의 기록을 도청하는 장치.
+- 키보드를 통한 입력의 기록을 도청하는 장치.
 
-**소프트웨어 방식**과 하드웨어 방식 모두 존재.
+- **소프트웨어 방식**과 하드웨어 방식 모두 존재.
+
+- 일반적 PC는 키보드 컨트롤을 위하여 IRQ(Interrupt ReQuest) 1번 채널을 사용.
+
+인터럽트 발생 즉시 키보드 인터럽트 핸들러(Keyboard Interrupt Handler)가 호출되어
+
+입력된 키의 스캔코드(scancode) 및 상태정보 획득
+
+
 
 
 ## Linux based keylogger
