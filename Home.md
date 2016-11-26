@@ -14,7 +14,11 @@
 7. [Q&A](https://github.com/Oss9935/-OSS-keylogger/wiki/Q-&-A)
 
 ## Team name : 영양실(조)
-## Team member : 김성경, 정동건, 김극동
+## Team member
+### 김성경 : Oss9935, BBKim
+### 정동건 : chungdk1993
+### 김극동 : kimgeukdong
+
 ### 
 ###Topic : Keylogger에 대한 설명과 keylogger기능들을 분석하고 활용하여 이를 GitHub를 통해 구현.
 ###Goal activity
