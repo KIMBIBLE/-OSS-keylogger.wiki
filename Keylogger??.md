@@ -12,12 +12,21 @@
 ![http://cfile1.uf.tistory.com/image/1756624D4E4BE61E099380](http://cfile1.uf.tistory.com/image/1756624D4E4BE61E099380)
 
 
-## How To Make A Keylogger
+## How To Make A Keylogger(Software)
 1. Windows : 윈도우 후킹에 사용되는 Win API SetWindowsHookEx(), GetAsyncKeyState()를 사용하는 방법 등등..
 2. 👍 Linux : UserLevel Keylogger, **KernelLevel Keylogger**
+3. GPU-based 
 
+![http://cfile22.uf.tistory.com/image/2166D34A58390513121F10](http://cfile22.uf.tistory.com/image/2166D34A58390513121F10)
+
+## UserLevel Keylogger
+1. 작성하기 편리함
+2. 기초적인 후킹 기술 사용  =>  탐지되기 쉬움
+ex) WIN API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState()를 사용
 
 ## KernelLevel Keylogger
-커널 내부로 삽입하는 방식을 통해 키로거를 구현하여 UserLevel Keylogger에 비해 탐지가 어려운 특징
 
-1. System Call 이용 : 
+1. 커널 내부로 삽입하는 방식을 통해 키로거를 구현  =>  UserLevel Keylogger에 비해 탐지가 어려운 특징
+2. 특정 System call, Driver 후킹하는 방식을 통해 구현  => 커널 무결성과 코드 검사 툴에 의해 감지될 수 있는 단점
+
+
