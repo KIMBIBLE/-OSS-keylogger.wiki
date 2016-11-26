@@ -12,7 +12,7 @@
 ***
 
 
-###2. Target : exe.c(Master Branch) 
+###2. Target : exe.c(Master Branch) //BBKim
 
 [https://github.com/Oss9935/-OSS-keylogger/commit/8e2ed325a5c9041ba4bf22e990c47d8942237055](https://github.com/Oss9935/-OSS-keylogger/commit/8e2ed325a5c9041ba4bf22e990c47d8942237055)
 
@@ -24,7 +24,7 @@
 ***
 
 
-###3. 코드 분석 및 향후 계획 파일 등 기타 잡다한 파일 push
+###3. 코드 분석 및 향후 계획 파일 등 기타 잡다한 파일 push  //BBKim
 
 [https://github.com/Oss9935/-OSS-keylogger/commit/f8b4e95a328a81d615abb72f74cd386c551e2265](https://github.com/Oss9935/-OSS-keylogger/commit/f8b4e95a328a81d615abb72f74cd386c551e2265)
 
@@ -36,11 +36,27 @@
 
 ***
 
-###4. Target : exe.c(Master Branch)
+###4. Target : exe.c(Master Branch)  //BBKim
 
 ![http://cfile3.uf.tistory.com/image/235D8D42583999310A77A2](http://cfile3.uf.tistory.com/image/235D8D42583999310A77A2)
 
 - 파일로 읽은 커널 로그를 소켓을 통해 전송하는 기능. (초기 버전)
+
+[https://github.com/Oss9935/-OSS-keylogger/commit/d2aa891d66e02cddb3dd400b40b079b572be316f](https://github.com/Oss9935/-OSS-keylogger/commit/d2aa891d66e02cddb3dd400b40b079b572be316f)
+
+***
+
+###5. 서버 클라이언트 간 Protocol 제작 및 기타 파일 pull request => Merge  //Chungdk1993
+
+![http://cfile7.uf.tistory.com/image/2644374658399A41076FE8](http://cfile7.uf.tistory.com/image/2644374658399A41076FE8)
+
+[https://github.com/Oss9935/-OSS-keylogger/commit/68364cb144a1a91f4242ac6604f7207de4da4632](https://github.com/Oss9935/-OSS-keylogger/commit/68364cb144a1a91f4242ac6604f7207de4da4632)
+
+
+
+***
+
+###6. 
 
 
 
