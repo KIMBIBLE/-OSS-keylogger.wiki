@@ -52,11 +52,44 @@
 
 [https://github.com/Oss9935/-OSS-keylogger/commit/68364cb144a1a91f4242ac6604f7207de4da4632](https://github.com/Oss9935/-OSS-keylogger/commit/68364cb144a1a91f4242ac6604f7207de4da4632)
 
+- 서버 클라이언트 간 프로토콜 제작!!
+
+***
+
+###6. Serv : 동건이의 새로운 Branch!! (Serv branch) : server.c //chungdk1993
+
+![http://cfile21.uf.tistory.com/image/2569CF4D58399E973678E8](http://cfile21.uf.tistory.com/image/2569CF4D58399E973678E8)
+
+- 서버 프로그램 branch 생성
 
 
 ***
 
-###6. 
+###7. Target : exe.c (send_log_client) // BBKim
+
+![http://cfile10.uf.tistory.com/image/210DC84F5839A00733105E](http://cfile10.uf.tistory.com/image/210DC84F5839A00733105E)
+
+- 클라이언트 개발을 위한 branch : send_log_client 생성
+
+- 갱신된 프로토콜 이용하도록 클라이언트 프로그램 수정
+
+
+
+***
+
+
+
+
+
+***
+# 향후 계획
+
+##1. Proposal한 추가 기능 구현!
+
+##2. 다른 방식의 키로거 구현
+
+##3. 여러 키로거 동작 방식 분석을 통해 키로거 방지/탐지 프로그램 개발
+
 
 
 
