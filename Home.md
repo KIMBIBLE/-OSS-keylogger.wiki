@@ -10,7 +10,7 @@
 3. [기능 제안](https://github.com/Oss9935/-OSS-keylogger/wiki/%EA%B8%B0%EB%8A%A5-%EC%A0%9C%EC%95%88)
 4. [Github를 통한 구현 과정](https://github.com/Oss9935/-OSS-keylogger/wiki/Github%EB%A5%BC-%ED%86%B5%ED%95%9C-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
 5. [참고 사이트](https://github.com/Oss9935/-OSS-keylogger/wiki/%EC%B0%B8%EA%B3%A0-%EC%82%AC%EC%9D%B4%ED%8A%B8)
-6. Q & A
+6. [Q&A](https://github.com/Oss9935/-OSS-keylogger/wiki/Q-&-A)
 
 ## Team name : 영양실(조)
 ## Team member : 김성경, 정동건, 김극동
