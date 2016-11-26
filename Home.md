@@ -5,7 +5,7 @@
 1. [키로거??](https://github.com/Oss9935/-OSS-keylogger/wiki/Keylogger%3F%3F)
 2. [키로거 분석](https://github.com/Oss9935/-OSS-keylogger/wiki/%ED%82%A4%EB%A1%9C%EA%B1%B0-%EB%B6%84%EC%84%9D)
 3. [기능 제안](https://github.com/Oss9935/-OSS-keylogger/wiki/%EA%B8%B0%EB%8A%A5-%EC%A0%9C%EC%95%88)
-4. [기능 제안](https://github.com/Oss9935/-OSS-keylogger/wiki/Github%EB%A5%BC-%ED%86%B5%ED%95%9C-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
+4. [Github를 통한 구현 과정](https://github.com/Oss9935/-OSS-keylogger/wiki/Github%EB%A5%BC-%ED%86%B5%ED%95%9C-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
 
 
 ## Team name : 영양실(조)
