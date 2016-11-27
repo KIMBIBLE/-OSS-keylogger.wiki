@@ -32,7 +32,7 @@
 ## UserLevel Keylogger
 1. 작성하기 편리함
 2. 기초적인 후킹 기술 사용  =>  탐지되기 쉬움
-ex) WIN API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState()를 사용
+ex) API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState()를 사용
 
 ## KernelLevel Keylogger
 
