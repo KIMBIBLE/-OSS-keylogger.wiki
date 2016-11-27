@@ -20,7 +20,9 @@
 
 ## How To Make A Keylogger(Software)
 1. Windows : 윈도우 후킹에 사용되는 Win API SetWindowsHookEx(), GetAsyncKeyState()를 사용하는 방법 등등..
+
 2. 👍 Linux : UserLevel Keylogger, **KernelLevel Keylogger**
+
 3. GPU-based 
 
 
