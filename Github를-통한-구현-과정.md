@@ -81,13 +81,31 @@
 
 ***
 
-###8. 
+###8. 동건 -> donggun branch를 통해 commit 과정을 거침. //chungdk1993
 
 
 
 ***
 
-###9. 
+###9. 23일 donggun branch 를 serv branch에 merge request 후, merge 됨. //chungdk1993
+
+
+
+***
+
+###10. 리눅스 환경에서 같은 GitHub 계정을 갖고 -OSS-keylogger fork 및 clone. // chungdk1993
+
+
+
+***
+###11. 윈도우 환경에서 사용하던 donggun branch를 리눅스 환경에서 master에 merge 함. // chungdk1993
+
+
+***
+###12. chungdk1993 repository에서 master에 대한 commit 진행
+
+
+***
 
 
 
