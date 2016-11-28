@@ -47,3 +47,16 @@ ex) API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState()�
 4. tty 버퍼 프로세싱 함수를 가로채는 방법도 존재.
 5. Interrupt handler 이용하는 방식 => 플랫폼 의존적인 특징으로 이식성이 낮음.
 6. **linux_keyboard_notifiers를 활용한 방식**
+
+
+
+
+
+
+
+
+
+***
+
+
+##[Back to Home](https://github.com/Oss9935/-OSS-keylogger/wiki)
