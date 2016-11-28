@@ -4,7 +4,7 @@
 
 [그림 출처 1] : http://4.bp.blogspot.com/-hKgwq94Gri4/T7Edgd8Mr4I/AAAAAAAAEWY/O36gUA0RtGY/s400/keylogger.png
 ## 목차
-0. [Git Hub를 활용한 Study Platform]
+0. [Git Hub를 활용한 Study Platform](https://github.com/Oss9935/-OSS-keylogger/wiki/%E3%85%87%EB%A6%B0%E3%85%87%E3%84%B9)
 1. [소개](https://github.com/Oss9935/-OSS-keylogger/wiki/Home)
 2. [키로거??](https://github.com/Oss9935/-OSS-keylogger/wiki/Keylogger%3F%3F)
 3. [키로거 분석](https://github.com/Oss9935/-OSS-keylogger/wiki/%ED%82%A4%EB%A1%9C%EA%B1%B0-%EB%B6%84%EC%84%9D)
