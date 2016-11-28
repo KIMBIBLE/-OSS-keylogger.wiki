@@ -5,22 +5,54 @@
 출처 : [http://blog.innotas.com/quiz-are-you-top-down-or-bottom-up](http://blog.innotas.com/quiz-are-you-top-down-or-bottom-up)
 
 
+***
+
+# Bottom-Up : 목차부터 공부하는 방식! 
 
 
-<img src="/Oss9935/-OSS-keylogger/blob/study/OS_STUDY/picture/top_down1.png?raw=true" alt="top_down1.png">    
-                                                       
+![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/bottomup.png?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/bottomup.png?raw=true)                                                     
+
 
 [그림 출처] : [http://istqbexamcertification.com/what-is-integration-testing/](http://istqbexamcertification.com/what-is-integration-testing/)
 
+## 장점
+###1. 
+
+###2. 
+
+
+## 딘점
+###1. 
+
+###2. 
+
+
+***
+
+
+
+# Top-down프로젝트를 선택하고 필요한 내용을 찾아 공부!
+
+![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/topdown.png?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/topdown.png?raw=true)
 
 [그림 출처] : [http://istqbexamcertification.com/what-is-integration-testing/](http://istqbexamcertification.com/what-is-integration-testing/)
+
+## 장점
+###1. 
+
+###2. 
+
+## 딘점
+###1. 
+
+###2. 
 
 
 # top-down의 기본적인 방식에 추가적으로 Github를 활용하여 학습을 하면 하나의 프로젝트를 수행하는데 있어서 많은 도움이 된다.                                                                                  
 ### 학습을 하는데 깃 허브를 활용하면 좋은 점                                                                                                                                                                   
-* 프로젝트에 필요한 다양한 소스코드를 얻을 수있음.                                                                                                        
+* 프로젝트에 필요한 다양한 오픈소스 활용 가능                                                                                                        
 * 여러 사람들의 의견을 즉각 반영하여 프로젝트 수정 가능.                                                                                        
-* 변경된 자료를 바로 바로 확인할 수 있다.                                                                                                                                                                                                                                                                                 
+* 자료 변경에 대한 기록 관리.                                                                                                                                                                                                                                                                                 
                                                                        
 # Study Road-Map                                                                                        
 (여기에 그 트리 같이해서 오에스에서 키로거 그 트리 사진 필요)                                                                           
