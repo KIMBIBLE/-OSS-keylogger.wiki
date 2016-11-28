@@ -1,5 +1,11 @@
 
 
+
+출처 : [http://blog.innotas.com/quiz-are-you-top-down-or-bottom-up](http://blog.innotas.com/quiz-are-you-top-down-or-bottom-up)
+
+
+
+
 <img src="/Oss9935/-OSS-keylogger/blob/study/OS_STUDY/picture/top_down1.png?raw=true" alt="top_down1.png">    
                                                        
 # top-down의 기본적인 방식에 추가적으로 Github를 활용하여 학습을 하면 하나의 프로젝트를 수행하는데 있어서 많은 도움이 된다.                                                                                  
