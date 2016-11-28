@@ -9,6 +9,13 @@
 
 <img src="/Oss9935/-OSS-keylogger/blob/study/OS_STUDY/picture/top_down1.png?raw=true" alt="top_down1.png">    
                                                        
+
+[그림 출처] : [http://istqbexamcertification.com/what-is-integration-testing/](http://istqbexamcertification.com/what-is-integration-testing/)
+
+
+[그림 출처] : [http://istqbexamcertification.com/what-is-integration-testing/](http://istqbexamcertification.com/what-is-integration-testing/)
+
+
 # top-down의 기본적인 방식에 추가적으로 Github를 활용하여 학습을 하면 하나의 프로젝트를 수행하는데 있어서 많은 도움이 된다.                                                                                  
 ### 학습을 하는데 깃 허브를 활용하면 좋은 점                                                                                                                                                                   
 * 프로젝트에 필요한 다양한 소스코드를 얻을 수있음.                                                                                                        
