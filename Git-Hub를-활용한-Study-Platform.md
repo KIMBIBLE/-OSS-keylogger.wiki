@@ -68,16 +68,22 @@
 ![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/RoadMap.png?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/RoadMap.png?raw=true)                                                                                                                       
 
 
+***
 
 
 
+![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir1.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir1.PNG)
+
+
+![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir2.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir2.PNG)
 
 
 
+![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir3.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir3.PNG)
 
 
 
-
+![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir4.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir4.PNG)
 
 
 ***
