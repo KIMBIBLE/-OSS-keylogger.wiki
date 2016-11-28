@@ -4,7 +4,7 @@
 
 [그림 출처 1] : http://4.bp.blogspot.com/-hKgwq94Gri4/T7Edgd8Mr4I/AAAAAAAAEWY/O36gUA0RtGY/s400/keylogger.png
 ## 목차
-0. 어떻게 키로거에 접근하게 되었는가???
+0. [Git Hub를 활용한 Study Platform]
 1. [소개](https://github.com/Oss9935/-OSS-keylogger/wiki/Home)
 2. [키로거??](https://github.com/Oss9935/-OSS-keylogger/wiki/Keylogger%3F%3F)
 3. [키로거 분석](https://github.com/Oss9935/-OSS-keylogger/wiki/%ED%82%A4%EB%A1%9C%EA%B1%B0-%EB%B6%84%EC%84%9D)
