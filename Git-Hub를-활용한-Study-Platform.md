@@ -16,15 +16,15 @@
 [그림 출처] : [http://istqbexamcertification.com/what-is-integration-testing/](http://istqbexamcertification.com/what-is-integration-testing/)
 
 ## 장점
-###1. 
+> ###1. 
 
-###2. 
+> ###2. 
 
 
 ## 단점
-###1. 
+> ###1. 
 
-###2. 
+> ###2. 
 
 
 ***
