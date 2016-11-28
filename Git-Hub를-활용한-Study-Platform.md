@@ -71,18 +71,17 @@
 ***
 
 
-
+##OS_STUDY
 ![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir1.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir1.PNG)
 
-
+##자료 분류
 ![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir2.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir2.PNG)
 
 
-
+##자료 정리
 ![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir3.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir3.PNG)
 
-
-
+##종합
 ![https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir4.PNG](https://github.com/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/dir4.PNG)
 
 
