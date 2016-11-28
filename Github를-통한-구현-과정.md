@@ -126,3 +126,4 @@
 
 ##[Back to Home](https://github.com/Oss9935/-OSS-keylogger/wiki)
 
+##NEXT : [키로거 대응 기술](https://github.com/Oss9935/-OSS-keylogger/wiki/%ED%82%A4%EB%A1%9C%EA%B1%B0-%EB%8C%80%EC%9D%91-%EA%B8%B0%EC%88%A0)
