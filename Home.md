@@ -1,6 +1,5 @@
 # Github를 통한 학습 플랫폼
-![sdfe](http://4.bp.blogspot.com/-hKgwq94Gri4/T7Edgd8Mr4I/AAAAAAAAEWY/O36gUA0RtGY/s400/keylogger.png)
-
+![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/study2.PNG?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/study2.PNG?raw=true)
 
 [그림 출처 1] : http://4.bp.blogspot.com/-hKgwq94Gri4/T7Edgd8Mr4I/AAAAAAAAEWY/O36gUA0RtGY/s400/keylogger.png
 ## 목차
