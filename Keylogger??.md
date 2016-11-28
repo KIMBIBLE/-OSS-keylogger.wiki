@@ -60,3 +60,5 @@ ex) API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState()�
 
 
 ##[Back to Home](https://github.com/Oss9935/-OSS-keylogger/wiki)
+
+##NEXT : [키로거 분석](https://github.com/Oss9935/-OSS-keylogger/wiki/%ED%82%A4%EB%A1%9C%EA%B1%B0-%EB%B6%84%EC%84%9D)
