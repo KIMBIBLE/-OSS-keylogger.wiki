@@ -1,5 +1,6 @@
+# 여러분의 공부 방식은??
 
-
+![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/top-down-bottom-up-blog.png?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/top-down-bottom-up-blog.png?raw=true)
 
 출처 : [http://blog.innotas.com/quiz-are-you-top-down-or-bottom-up](http://blog.innotas.com/quiz-are-you-top-down-or-bottom-up)
 
