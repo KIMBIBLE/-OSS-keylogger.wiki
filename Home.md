@@ -9,7 +9,7 @@
 
 2. [Intro](https://github.com/Oss9935/-OSS-keylogger/wiki/Intro)
 
-3. [Git Hub를 활용한 Study Platform](https://github.com/Oss9935/-OSS-keylogger/wiki/%E3%85%87%EB%A6%B0%E3%85%87%E3%84%B9)
+3. [Git Hub를 활용한 Study Platform](https://github.com/Oss9935/-OSS-keylogger/wiki/Git-Hub%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-Study-Platform)
 
 4. [키로거??](https://github.com/Oss9935/-OSS-keylogger/wiki/Keylogger%3F%3F)
 5. [키로거 분석](https://github.com/Oss9935/-OSS-keylogger/wiki/%ED%82%A4%EB%A1%9C%EA%B1%B0-%EB%B6%84%EC%84%9D)
