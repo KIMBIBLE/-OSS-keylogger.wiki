@@ -82,28 +82,19 @@
 ***
 
 ###8. 동건 -> donggun branch를 통해 commit 과정을 거침. //chungdk1993
-
-
-
-***
-
-###9. 23일 donggun branch 를 serv branch에 merge request 후, merge 됨. //chungdk1993
-
+![stage8](http://cfile224.uf.daum.net/image/24097547583D59E31397D9)
 
 
 ***
 
-###10. 리눅스 환경에서 같은 GitHub 계정을 갖고 -OSS-keylogger fork 및 clone. // chungdk1993
-
-
-
-***
-###11. 윈도우 환경에서 사용하던 donggun branch를 리눅스 환경에서 master에 merge 함. // chungdk1993
+###9. 리눅스 환경에서 같은 GitHub 계정을 갖고 -OSS-keylogger fork 및 clone. // chungdk1993
+![stage9](http://cfile219.uf.daum.net/image/217CB147583D59E3140C3A)
 
 
 ***
-###12. chungdk1993 repository에서 master에 대한 commit 진행
 
+###10. Oss9935의 master에 대한 지속적인 branch merge 및 commit // Oss9935, chungdk1993
+![stage10](http://cfile220.uf.daum.net/image/2220DA47583D59E41AED3C)
 
 ***
 
