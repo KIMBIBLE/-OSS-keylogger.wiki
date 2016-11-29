@@ -37,26 +37,26 @@
 #
 #
 ## UserLevel Keylogger
-● 작성하기 편리함
+>● 작성하기 편리함
 
-● 기초적인 후킹 기술 사용  =>  탐지되기 쉬움
+>● 기초적인 후킹 기술 사용  =>  탐지되기 쉬움
 
 ex) API를 통해 keystrockes를 모니터링하는 방식. GetAsyncKeyState()를 사용
 
 ## KernelLevel Keylogger
 
-● 커널 내부로 삽입하는 방식을 통해 키로거를 구현  =>  UserLevel Keylogger에 비해 탐지가 어려운 특징
+>● 커널 내부로 삽입하는 방식을 통해 키로거를 구현  =>  UserLevel Keylogger에 비해 탐지가 어려운 특징
 
-● 특정 System call(sys_read, sys_write), Driver 후킹하는 방식을 통해 구현 
+>● 특정 System call(sys_read, sys_write), Driver 후킹하는 방식을 통해 구현 
 => 커널 무결성과 코드 검사 툴에 의해 감지될 수 있는 단점
 
-● sys_read, sys_write 시스템 콜 사용으로 전체 시스템이 불안정해지고 느려지는 단점
+>● sys_read, sys_write 시스템 콜 사용으로 전체 시스템이 불안정해지고 느려지는 단점
 
-● tty 버퍼 프로세싱 함수를 가로채는 방법도 존재.
+>● tty 버퍼 프로세싱 함수를 가로채는 방법도 존재.
 
-● Interrupt handler 이용하는 방식 => 플랫폼 의존적인 특징으로 이식성이 낮음.
+>● Interrupt handler 이용하는 방식 => 플랫폼 의존적인 특징으로 이식성이 낮음.
 
-● **linux_keyboard_notifiers를 활용한 방식**
+>● **linux_keyboard_notifiers를 활용한 방식**
 
 
 
