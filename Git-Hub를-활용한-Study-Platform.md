@@ -7,7 +7,8 @@
 
 ***
 
-# Bottom-Up : 목차부터 공부하는 방식! 
+# ※Bottom-Up
+# 목차부터 공부하는 방식! 
 
 
 ![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/bottomup.png?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/bottomup.png?raw=true)                                                     
@@ -31,8 +32,8 @@
 
 
 
-# Top-down : 프로젝트를 선택하고 필요한 
-#            내용을 찾아 공부!
+# ※Top-down : 
+# 프로젝트를 선택하고 필요한 내용을 찾아 공부!
 
 ![/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/topdown.png?raw=true](/Oss9935/-OSS-keylogger/blob/master/OS_STUDY/picture/topdown.png?raw=true)
 
