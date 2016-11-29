@@ -16,11 +16,11 @@
 ### 
 #Topic : GitHub를 통한 학습 플랫폼 제시
 #Goal activity 
-##※Main※ 
-#Top-Down 방식을 활용한 Github 프로젝트 학습 방안 제시
+#※Main※ 
+##Top-Down 방식을 활용한 Github 프로젝트 학습 방안 제시
 
-##※Sub※ 
-#Keylogger 분석을 통한 사용자의 키 입력에 대한 처리 과정의 이해
+#※Sub※ 
+##Keylogger 분석을 통한 사용자의 키 입력에 대한 처리 과정의 이해
 
 
 ***
