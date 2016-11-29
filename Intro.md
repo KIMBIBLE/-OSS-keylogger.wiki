@@ -24,7 +24,7 @@
 
 ![http://file.thisisgame.com/upload/nboard/news/2015/08/03/20150803185059_1120.jpg](http://file.thisisgame.com/upload/nboard/news/2015/08/03/20150803185059_1120.jpg)
 
-# Github가 학습 플랫폼이 될 수 있다!!**
+# Github가 학습 플랫폼이 될 수 있다!!
 
 
 
