@@ -14,7 +14,7 @@
 
 
 ### 
-#Topic : Github를 통한 학습 플랫폼 제시
+#Topic : GitHub를 통한 학습 플랫폼 제시
 #Goal activity 
 ##※Main※ top-down 방식을 활용한 Github 프로젝트 학습 방안 제시
 
