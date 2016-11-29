@@ -38,7 +38,7 @@
 [그림 출처] : [http://istqbexamcertification.com/what-is-integration-testing/](http://istqbexamcertification.com/what-is-integration-testing/)
 
 ## 장점
-> ###1. 
+> ###1. 전체적인 흐름을 파악하기 용이하다!! 
 
 > ###2. 
 
