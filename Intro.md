@@ -20,7 +20,7 @@
 
 ![http://cfile7.uf.tistory.com/image/25511F50517E55A02A410C](http://cfile7.uf.tistory.com/image/25511F50517E55A02A410C)
 
-## 이 많은 걸 어떻게 공부를 할까??
+## 이 많은 걸 어떻게 공부 할 수 있을까??
 
 ![http://file.thisisgame.com/upload/nboard/news/2015/08/03/20150803185059_1120.jpg](http://file.thisisgame.com/upload/nboard/news/2015/08/03/20150803185059_1120.jpg)
 
